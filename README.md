@@ -1,5 +1,7 @@
 <div align="center" style="text-align:center">
-  
+- Wi-Fi https://ftp.hp.com/pub/softpaq/sp157001-157500/sp157292.exe
+- 블루투스 https://ftp.hp.com/pub/softpaq/sp155001-155500/sp155303.exe
+
 
 ![header](https://capsule-render.vercel.app/api?animation=fadeIn&type=transparent&height=70&section=header&text=Syshin's%20Github&fontSize=50)
 
