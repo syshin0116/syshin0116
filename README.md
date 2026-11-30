@@ -18,7 +18,7 @@ I build LLM agents and retrieval systems. At work that means agent platforms and
 
 #### Writing
 
-Recent posts from [syshin0116.dev](https://syshin0116.dev), mostly in Korean:
+Recent posts from [syshin0116.dev](https://syshin0116.dev):
 
 <!-- BLOG-POST-LIST:START -->
 - [RAG 대신 위키](https://syshin0116.vercel.app/blog/wiki-instead-of-rag) <sub>2026-10-05</sub>
