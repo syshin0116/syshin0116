@@ -20,7 +20,8 @@ I build LLM agents and retrieval systems. At work that means agent platforms and
 
 Recent posts from [syshin0116.dev](https://syshin0116.dev), mostly in Korean:
 
-<!-- BLOG-POST-LIST:START -->- [RAG 대신 위키](https://syshin0116.vercel.app/blog/wiki-instead-of-rag) <sub>2026-10-05</sub>
+<!-- BLOG-POST-LIST:START -->
+- [RAG 대신 위키](https://syshin0116.vercel.app/blog/wiki-instead-of-rag) <sub>2026-10-05</sub>
 - [LLM 에이전트가 화면 변경을 놓치지 않게 만드는 상태 동기화](https://syshin0116.vercel.app/blog/agent-state-synchronization) <sub>2026-08-26</sub>
 - [CI 최적화, 626초에서 90초까지: 실패한 가설과 측정법](https://syshin0116.vercel.app/blog/ci-optimization-measurements) <sub>2026-08-20</sub>
 - [Azure B시리즈 CPU 크레딧 고갈로 CI가 무너진 날](https://syshin0116.vercel.app/blog/azure-cpu-credits-ci-failure) <sub>2026-07-16</sub>
@@ -34,5 +35,3 @@ Fixes in [aegra](https://github.com/aegra/aegra/pulls?q=author%3Asyshin0116) (mu
 #### Stack
 
 [![Stack](https://skillicons.dev/icons?i=py,ts,fastapi,nextjs,react,postgres,redis,docker,kubernetes,aws,gcp,vercel&perline=12)](https://skillicons.dev)
-
-LangGraph · pgvector · Qdrant on top of that.
