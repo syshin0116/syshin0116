@@ -25,8 +25,7 @@ Recent posts from [syshin0116.dev](https://syshin0116.dev):
 - [LLM 에이전트가 화면 변경을 놓치지 않게 만드는 상태 동기화](https://syshin0116.vercel.app/blog/agent-state-synchronization) <sub>2026-08-26</sub>
 - [CI 최적화, 626초에서 90초까지: 실패한 가설과 측정법](https://syshin0116.vercel.app/blog/ci-optimization-measurements) <sub>2026-08-20</sub>
 - [Azure B시리즈 CPU 크레딧 고갈로 CI가 무너진 날](https://syshin0116.vercel.app/blog/azure-cpu-credits-ci-failure) <sub>2026-07-16</sub>
-- [2026-W28 AI 트렌드 다이제스트](https://syshin0116.vercel.app/blog/tech-trends-2026-w28) <sub>2026-07-06</sub>
-<!-- BLOG-POST-LIST:END -->
+- [2026-W28 AI 트렌드 다이제스트](https://syshin0116.vercel.app/blog/tech-trends-2026-w28) <sub>2026-07-06</sub><!-- BLOG-POST-LIST:END -->
 
 #### Open source contributions
 
