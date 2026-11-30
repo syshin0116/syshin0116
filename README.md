@@ -9,7 +9,7 @@
 
 I build LLM agents and retrieval systems. At work that means agent platforms and the runtime around them. On the side I make tools for coding agents and use my blog as a testbed for RAG.
 
-#### Building
+#### Projects
 
 - [**nuartz**](https://github.com/syshin0116/nuartz): publish an Obsidian vault as a Next.js site, with wikilinks, graph view, search, and AI-ready Markdown + MCP
 - [**clidex**](https://github.com/syshin0116/clidex): CLI tool discovery for AI agents, from the shell or an MCP server
