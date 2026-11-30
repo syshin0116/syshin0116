@@ -30,6 +30,7 @@ Recent posts from [syshin0116.dev](https://syshin0116.dev):
 #### Open source contributions
 
 - [aegra](https://github.com/aegra/aegra/pulls?q=author%3Asyshin0116): release resources when DB init fails, let replicas boot together on an empty database
+- [RAG-Anything](https://github.com/HKUDS/RAG-Anything/pull/223): stop double-wrapping `EmbeddingFunc` in the examples
 - [kaneo](https://github.com/usekaneo/kaneo/pull/2233): keep hidden subtasks nested under their parents in list view
 - [LangChain-OpenTutorial](https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial/pulls?q=author%3Asyshin0116): tutorials on LlamaParse and Upstage document loaders, conversation memory, and a CoT web search agent
 
