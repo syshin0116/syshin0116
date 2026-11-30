@@ -16,7 +16,7 @@ I build LLM agents and retrieval systems. At work that means agent platforms and
 - [**syshin0116.dev**](https://github.com/syshin0116/syshin0116.dev): my blog, plus a LangGraph chatbot used to compare retrieval methods on a corpus I know well
 - [**document-arena**](https://github.com/syshin0116/document-arena): a workbench for building and comparing document pipelines
 
-#### Writing
+#### Blog
 
 Recent posts from [syshin0116.dev](https://syshin0116.dev):
 
@@ -28,9 +28,11 @@ Recent posts from [syshin0116.dev](https://syshin0116.dev):
 - [2026-W28 AI 트렌드 다이제스트](https://syshin0116.vercel.app/blog/tech-trends-2026-w28) <sub>2026-07-06</sub>
 <!-- BLOG-POST-LIST:END -->
 
-#### Open source
+#### Open source contributions
 
-Fixes in [aegra](https://github.com/aegra/aegra/pulls?q=author%3Asyshin0116) (multi-replica boot, cleanup on DB init failure) and [kaneo](https://github.com/usekaneo/kaneo/pull/2233). Wrote several notebooks for [LangChain-OpenTutorial](https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial/pulls?q=author%3Asyshin0116).
+- [aegra](https://github.com/aegra/aegra/pulls?q=author%3Asyshin0116): release resources when DB init fails, let replicas boot together on an empty database
+- [kaneo](https://github.com/usekaneo/kaneo/pull/2233): keep hidden subtasks nested under their parents in list view
+- [LangChain-OpenTutorial](https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial/pulls?q=author%3Asyshin0116): tutorials on LlamaParse and Upstage document loaders, conversation memory, and a CoT web search agent
 
 #### Stack
 
