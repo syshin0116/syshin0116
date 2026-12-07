@@ -29,7 +29,7 @@ Recent posts from [syshin0116.dev](https://syshin0116.dev):
 
 #### Open source contributions
 
-[aegra](https://github.com/aegra/aegra/pulls?q=author%3Asyshin0116) · [RAG-Anything](https://github.com/HKUDS/RAG-Anything/pull/223) · [kaneo](https://github.com/usekaneo/kaneo/pull/2233) · [LangChain-OpenTutorial](https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial/pulls?q=author%3Asyshin0116)
+[aegra](https://github.com/aegra/aegra) · [RAG-Anything](https://github.com/HKUDS/RAG-Anything) · [kaneo](https://github.com/usekaneo/kaneo) · [LangChain-OpenTutorial](https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial)
 
 #### Stack
 
