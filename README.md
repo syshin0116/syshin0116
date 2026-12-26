@@ -21,11 +21,11 @@ I build LLM agents and retrieval systems. At work that means agent platforms and
 Recent posts from [syshin0116.dev](https://syshin0116.dev):
 
 <!-- BLOG-POST-LIST:START -->
-- [RAG 대신 위키](https://syshin0116.vercel.app/blog/wiki-instead-of-rag) <sub>2026-10-05</sub>
-- [LLM 에이전트가 화면 변경을 놓치지 않게 만드는 상태 동기화](https://syshin0116.vercel.app/blog/agent-state-synchronization) <sub>2026-08-26</sub>
-- [CI 최적화, 626초에서 90초까지: 실패한 가설과 측정법](https://syshin0116.vercel.app/blog/ci-optimization-measurements) <sub>2026-08-20</sub>
-- [Azure B시리즈 CPU 크레딧 고갈로 CI가 무너진 날](https://syshin0116.vercel.app/blog/azure-cpu-credits-ci-failure) <sub>2026-07-16</sub>
-- [2026-W28 AI 트렌드 다이제스트](https://syshin0116.vercel.app/blog/tech-trends-2026-w28) <sub>2026-07-06</sub><!-- BLOG-POST-LIST:END -->
+- [Pots, Hermes, LangBot 비교: 메신저에 사는 AI 봇 고르기](https://syshin0116.vercel.app/blog/pots-hermes-langbot-comparison) <sub>2026-12-26</sub>
+- [pi-durable과 LangGraph + Aegra 비교: 에이전트가 일하다 죽으면](https://syshin0116.vercel.app/blog/pi-durable-vs-langgraph-aegra) <sub>2026-12-26</sub>
+- [LLM을 덜 쓰고 지식을 쌓는 방법: 개인 노트, 팀 문서, 에이전트 메모리](https://syshin0116.vercel.app/blog/building-knowledge-with-less-llm) <sub>2026-12-26</sub>
+- [4초 폴링을 SSE와 Redis로 바꾸기](https://syshin0116.vercel.app/blog/replacing-polling-with-sse-and-redis) <sub>2026-12-26</sub>
+- [RAG 대신 위키](https://syshin0116.vercel.app/blog/wiki-instead-of-rag) <sub>2026-10-05</sub><!-- BLOG-POST-LIST:END -->
 
 #### Open source contributions
 
