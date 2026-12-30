@@ -21,11 +21,11 @@ I build LLM agents and retrieval systems. At work that means agent platforms and
 Recent posts from [syshin0116.dev](https://syshin0116.dev):
 
 <!-- BLOG-POST-LIST:START -->
+- [에이전트 세션 관리 도구 개발기](https://syshin0116.vercel.app/blog/agent-session-manager) <sub>2026-12-29</sub>
 - [Pots, Hermes, LangBot 비교: 메신저에 사는 AI 봇 고르기](https://syshin0116.vercel.app/blog/pots-hermes-langbot-comparison) <sub>2026-12-26</sub>
 - [pi-durable과 LangGraph + Aegra 비교: 에이전트가 일하다 죽으면](https://syshin0116.vercel.app/blog/pi-durable-vs-langgraph-aegra) <sub>2026-12-26</sub>
 - [LLM을 덜 쓰고 지식을 쌓는 방법: 개인 노트, 팀 문서, 에이전트 메모리](https://syshin0116.vercel.app/blog/building-knowledge-with-less-llm) <sub>2026-12-26</sub>
-- [4초 폴링을 SSE와 Redis로 바꾸기](https://syshin0116.vercel.app/blog/replacing-polling-with-sse-and-redis) <sub>2026-12-26</sub>
-- [RAG 대신 위키](https://syshin0116.vercel.app/blog/wiki-instead-of-rag) <sub>2026-10-05</sub><!-- BLOG-POST-LIST:END -->
+- [4초 폴링을 SSE와 Redis로 바꾸기](https://syshin0116.vercel.app/blog/replacing-polling-with-sse-and-redis) <sub>2026-12-26</sub><!-- BLOG-POST-LIST:END -->
 
 #### Open source contributions
 
